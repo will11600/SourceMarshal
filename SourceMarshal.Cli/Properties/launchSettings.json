@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "SourceMarshal.Cli": {
+      "commandName": "Project",
+      "commandLineArgs": "\"D:\\Unity Projects\""
+    }
+  }
+}
